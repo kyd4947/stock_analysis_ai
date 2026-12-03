@@ -10,11 +10,10 @@ from google import genai
 from backend.core.config import settings
 
 _MODELS = [
-    "gemini-2.5-flash",       # 20/day
-    "gemini-3.5-flash",       # 20/day
-    "gemini-3.1-flash-lite",  # 500/day — 가장 여유 있음
+    "gemini-3.6-flash",       # 20/day — 최신 메인
+    "gemini-3.5-flash-lite",  # 500/day
+    "gemini-3.1-flash-lite",  # 500/day
     "gemini-2.5-flash-lite",  # 20/day
-    "gemini-3.0-flash",       # 20/day — "Gemini 3 Flash"
 ]
 
 _STYLE_MAP = {
@@ -453,7 +452,7 @@ JSON만 응답. 마크다운 금지.
         from google.genai import types as _gt
         client = _client()
         resp = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model=_MODELS[0],
             contents=prompt,
             config=_gt.GenerateContentConfig(
                 thinking_config=_gt.ThinkingConfig(thinking_budget=8000)
@@ -544,7 +543,7 @@ JSON only. No markdown.
         from google.genai import types as _gt
         client = _client()
         resp = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model=_MODELS[0],
             contents=prompt,
             config=_gt.GenerateContentConfig(
                 thinking_config=_gt.ThinkingConfig(thinking_budget=8000)

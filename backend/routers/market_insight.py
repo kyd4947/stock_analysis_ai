@@ -67,7 +67,7 @@ async def analyze_test():
 
     # 각 버전에서 간단한 생성 테스트
     for ver in ["v1", "v1beta"]:
-        for model_name in ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"]:
+        for model_name in gemini_svc._MODELS:
             try:
                 client = _genai.Client(api_key=key, http_options={"api_version": ver})
                 resp = client.models.generate_content(model=model_name, contents="hi")

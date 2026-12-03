@@ -4,7 +4,7 @@
 
 - **Backend**: Python FastAPI (Fly.io, 도쿄 리전)
 - **Frontend**: Next.js 14 + Tailwind CSS + Shadcn/UI (Vercel)
-- **AI**: Google Gemini (5개 모델 fallback 체인)
+- **AI**: Google Gemini (4개 모델 fallback 체인)
 - **인증**: 비밀번호 로그인 + 자체 구현 JWT (7일 유효)
 
 ## 디렉토리 구조
@@ -80,7 +80,7 @@ stock_analysis_ai/
 4. Gemini AI 분석 — 기술지표 포함 프롬프트
    ├── 점수(0~100%), 시그널(BUY/HOLD/WATCH/SELL)
    ├── AI 요약 + 근거 + 리스크 경고
-   └── 모델 fallback: 2.5-flash → 3.5-flash → 3.1-flash-lite → 2.5-flash-lite → 3.0-flash
+   └── 모델 fallback: 3.6-flash → 3.5-flash-lite → 3.1-flash-lite → 2.5-flash-lite
        ↓
 5. 결과 메모리 캐시 (30분 TTL)
        ↓
