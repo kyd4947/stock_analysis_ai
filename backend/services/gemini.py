@@ -13,7 +13,7 @@ _MODELS = [
     "gemini-3.6-flash",       # 20/day — 최신 메인
     "gemini-3.5-flash-lite",  # 500/day
     "gemini-3.1-flash-lite",  # 500/day
-    "gemini-2.5-flash-lite",  # 20/day
+    "gemini-2.5-flash",       # 20/day — 2.5 Flash Lite는 신규 사용자 제공 중단
 ]
 
 _STYLE_MAP = {

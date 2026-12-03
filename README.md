@@ -80,7 +80,7 @@ stock_analysis_ai/
 4. Gemini AI 분석 — 기술지표 포함 프롬프트
    ├── 점수(0~100%), 시그널(BUY/HOLD/WATCH/SELL)
    ├── AI 요약 + 근거 + 리스크 경고
-   └── 모델 fallback: 3.6-flash → 3.5-flash-lite → 3.1-flash-lite → 2.5-flash-lite
+   └── 모델 fallback: 3.6-flash → 3.5-flash-lite → 3.1-flash-lite → 2.5-flash
        ↓
 5. 결과 메모리 캐시 (30분 TTL)
        ↓
